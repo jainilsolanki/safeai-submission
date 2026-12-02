@@ -1,6 +1,6 @@
 # Service usage dashboard
 
-[Live dashboard](#) · [CI status](#)
+[Live dashboard](https://safeai-submission.vercel.app/?from=2026-10-24&to=2026-10-30) · [![CI](https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml/badge.svg)](https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml)
 
 ![Dashboard screenshot placeholder](./screenshot-placeholder.png)
 
