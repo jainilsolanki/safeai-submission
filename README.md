@@ -32,8 +32,8 @@
 
 ## Time spent
 
-- Implementation: [your estimate]
-- Review and verification: [your estimate]
+- Implementation: ~1 hour for the core; ~1 hour more for the stretches and chart polish.
+- Review and verification: ~20 minutes.
 
 ## Details
 
