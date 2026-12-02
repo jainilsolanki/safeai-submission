@@ -1,8 +1,21 @@
 # Service usage dashboard
 
-[Live dashboard](https://safeai-submission.vercel.app/?from=2026-10-24&to=2026-10-30) · [![CI](https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml/badge.svg)](https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml)
+<table>
+  <tr>
+    <td align="center" valign="middle"><a href="https://safeai-submission.vercel.app/?from=2026-10-24&to=2026-10-30"><strong>Open live dashboard ↗</strong></a></td>
+    <td align="center" valign="middle"><a href="https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml"><img src="https://github.com/jainilsolanki/safeai-submission/actions/workflows/ci.yml/badge.svg" alt="CI status" height="20"></a></td>
+  </tr>
+</table>
 
-![Dashboard screenshot placeholder](./screenshot-placeholder.png)
+## Screenshots
+
+### Dashboard overview
+
+![Dashboard overview](screenshots/dashboard.png)
+
+### Chart detail
+
+![Daily chart detail](screenshots/chart-detail.png)
 
 ## Key decisions
 
